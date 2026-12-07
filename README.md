@@ -2,7 +2,9 @@
 
 Welcome to my GitHub.
 
-I am a Junior Data Engineer trained at Jedha, with hands-on experience in data migration and integration through an internship at APRIL International. My work focuses on ETL pipelines, data processing, automation, and building reliable workflows for analytics and deployment.
+I am a Data Engineer with over one year of professional experience in data migration and integration at APRIL International, following my training in Data Science and Engineering at Jedha.
+
+My work focuses on ETL pipeline development, process automation, API integration and data quality. I am particularly interested in data architecture, workflow orchestration, cloud technologies and the integration of AI into modern data engineering practices.
 
 ## Core Skills
 - Languages: Python, SQL, Java
